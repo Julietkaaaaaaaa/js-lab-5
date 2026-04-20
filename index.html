@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Гра Клікер (Лаб 5)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="start-screen" class="screen active">
+        <h1>Гра "Клікер"</h1>
+        
+        <div class="settings">
+            <label for="difficulty">Оберіть рівень складності:</label>
+            <select id="difficulty">
+                <option value="" disabled selected>-- Оберіть складність --</option>
+                <option value="easy">Низький (4 сек, великий блок)</option>
+                <option value="medium">Середній (2 сек, середній блок)</option>
+                <option value="hard">Високий (1 сек, малий блок)</option>
+            </select>
+
+            <label for="color">Оберіть колір блоку:</label>
+            <select id="color">
+                <option value="" disabled selected>-- Оберіть колір --</option>
+                <option value="red">Червоний</option>
+                <option value="green">Зелений</option>
+                <option value="blue">Синій</option>
+                <option value="purple">Фіолетовий</option>
+            </select>
+        </div>
+
+        <button id="start-btn">СТАРТ</button>
+        <p id="error-msg" class="hidden error">Будь ласка, оберіть складність та колір!</p>
+    </div>
+
+    <div id="game-screen" class="screen hidden">
+        <div class="game-header">
+            <h2>Рахунок: <span id="score">0</span></h2>
+            <h2>Час: <span id="time">0.0</span> с</h2>
+            <button id="restart-btn" class="hidden">Почати заново</button>
+        </div>
+        
+        <div id="game-area">
+            <div id="target-block"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
